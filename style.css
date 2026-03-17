@@ -1,0 +1,99 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    color: #ffff;
+    height: 100vh;
+}
+main{
+    background-color:rgb(2, 3, 23);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+header{
+    display: flex;
+    /* border: solid; */
+    gap: 5px;
+    width: 250px;
+    justify-content: space-between;
+    margin-bottom: 15px;
+
+}
+
+.XO{
+    background-color: rgb(23, 22, 51);
+    width: 60px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    font-weight:bold;
+    cursor: pointer;
+    border: solid 2px black;
+    border-radius: 15px;
+    opacity: 0.5;
+    transition: ease;
+}
+.XO:hover{
+    border: solid 5px rgb(38, 34, 70);
+}
+
+#X{
+    color: rgb(48, 84, 110,0.775);
+}
+#O{
+    color: rgba(128, 0, 96, 0.775);
+}
+#board{
+    display: grid;
+    grid-template-columns: repeat(3,70px);
+    grid-template-rows: repeat(3,70px);
+    gap: 10px;
+}
+.cell{
+    /* border: solid; */
+    background-color: rgb(22, 41, 65);
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s background;
+
+}
+.cell:hover{
+    background-color: rgba(36, 81, 116, 0.813);
+}
+.restartbtn{
+    height: 30px;
+    width: 200px;
+    padding: 20px;
+    margin-top: 30px;
+    border: solid 5px rgb(38, 34, 70);
+    border-radius: 15px;
+    /* visibility: hidden; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: black;
+    color: rgba(36, 81, 116, 0.813) ;
+    font-size: 20px;
+
+
+}
+.active-player{
+    opacity: 1;
+    border: solid 5px rgb(38, 34, 70);
+}
+.h3{
+    display: flex;
+    align-items: center;
+}
